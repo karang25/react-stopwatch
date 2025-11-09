@@ -1,0 +1,63 @@
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(181, 181, 181);
+}
+.stopwatch{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 5px solid;
+  border-radius: 50px;
+  background-color: white;
+  padding: 30px;
+
+}
+.display{
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: bold;
+  color: rgb(76, 76, 76);
+  text-shadow: 2px 2px 2px;
+  margin-bottom: 25px;
+}
+.controls button{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px;
+  min-width: 125px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.5s ease;
+}
+.start-btn{
+  background-color: rgb(6, 212, 6);
+}
+.start-btn:hover{
+  background-color: rgb(1, 145, 1);
+
+}
+
+.stop-btn{
+  background-color: rgb(255, 2, 2);
+}
+.stop-btn:hover{
+  background-color: rgb(197, 2, 5);
+
+}
+
+.reset-btn{
+  background-color: rgb(2, 150, 255);
+}
+.reset-btn:hover{
+  background-color: rgb(1, 113, 178);
+
+}
+
+
+
